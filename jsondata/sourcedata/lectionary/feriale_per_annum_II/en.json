@@ -396,16 +396,16 @@
         "gospel": "Matthew 6:24-34"
     },
     "OrdWeekday12Monday": {
-        "first_reading": "",
-        "responsorial_psalm": "",
-        "gospel_acclamation": "",
-        "gospel": ""
+        "first_reading": "2 Kings 17:5-8, 13-15a, 18",
+        "responsorial_psalm": "Psalm 60:3, 4-5, 12-13",
+        "gospel_acclamation": "Hebrews 4:12",
+        "gospel": "Matthew 7:1-5"
     },
     "OrdWeekday12Tuesday": {
-        "first_reading": "",
-        "responsorial_psalm": "",
-        "gospel_acclamation": "",
-        "gospel": ""
+        "first_reading": "2 Kings 19:9b-11, 14-21, 31-35a, 36",
+        "responsorial_psalm": "Psalm 48:2-3ab, 3cd-4, 10-11",
+        "gospel_acclamation": "John 8:12",
+        "gospel": "Matthew 7:6, 12-14"
     },
     "OrdWeekday12Wednesday": {
         "first_reading": "",
@@ -414,22 +414,22 @@
         "gospel": ""
     },
     "OrdWeekday12Thursday": {
-        "first_reading": "",
-        "responsorial_psalm": "",
-        "gospel_acclamation": "",
-        "gospel": ""
+        "first_reading": "2 Kings 24:8-17",
+        "responsorial_psalm": "Psalm 79:1b-2, 3-5, 8, 9",
+        "gospel_acclamation": "John 14:23",
+        "gospel": "Matthew 7:21-29"
     },
     "OrdWeekday12Friday": {
-        "first_reading": "",
-        "responsorial_psalm": "",
-        "gospel_acclamation": "",
-        "gospel": ""
+        "first_reading": "2 Kings 25:1-12",
+        "responsorial_psalm": "Psalm 137:1-2, 3, 4-5, 6",
+        "gospel_acclamation": "Matthew 8:17",
+        "gospel": "Matthew 8:1-4"
     },
     "OrdWeekday12Saturday": {
-        "first_reading": "",
-        "responsorial_psalm": "",
-        "gospel_acclamation": "",
-        "gospel": ""
+        "first_reading": "Lamentations 2:2, 10-14, 18-19",
+        "responsorial_psalm": "Psalm 74:1b-2, 3-5, 6-7, 20-21",
+        "gospel_acclamation": "Matthew 8:17",
+        "gospel": "Matthew 8:5-17"
     },
     "OrdWeekday13Monday": {
         "first_reading": "",
@@ -438,10 +438,10 @@
         "gospel": ""
     },
     "OrdWeekday13Tuesday": {
-        "first_reading": "",
-        "responsorial_psalm": "",
-        "gospel_acclamation": "",
-        "gospel": ""
+        "first_reading": "Amos 3:1-8; 4:11-12",
+        "responsorial_psalm": "Psalm 5:4b-6a, 6b-7, 8",
+        "gospel_acclamation": "Psalm 130:5",
+        "gospel": "Matthew 8:23-27"
     },
     "OrdWeekday13Wednesday": {
         "first_reading": "",
